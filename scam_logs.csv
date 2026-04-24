@@ -1,0 +1,2 @@
+timestamp,text,language,risk_level,risk_score,ai_label,confidence
+2026-04-24T19:27:52.075926,urgent kyc do it,nl,HIGH,45,SCAM,0.76
